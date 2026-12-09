@@ -7,16 +7,38 @@ permissions:
 
 jobs:
   checks:
-    name: Синтаксис и автотесты
+    name: Синтаксис, автотесты и сквозной сценарий
     runs-on: ubuntu-latest
     steps:
-      - name: Получить исходники
-        uses: actions/checkout@v5
+      - name: Сделать чистый клон
+        run: |
+          git clone --no-checkout "https://github.com/$GITHUB_REPOSITORY.git" project-clean-check
+          cd project-clean-check
+          git fetch origin "$GITHUB_SHA"
+          git switch --detach "$GITHUB_SHA"
       - name: Подготовить Node.js
         uses: actions/setup-node@v5
         with:
           node-version: '24'
       - name: Установить по lockfile
+        working-directory: project-clean-check
         run: npm ci
       - name: Проверить проект
+        working-directory: project-clean-check
         run: npm run check
+      - name: Проверить пользовательский сценарий в Chrome
+        working-directory: project-clean-check
+        run: |
+          python3 -m http.server 8000 --bind 127.0.0.1 &
+          server_pid=$!
+          trap 'kill "$server_pid"' EXIT
+          url=http://127.0.0.1:8000/checks/browser.html
+          curl --fail --silent --retry 5 --retry-connrefused "$url" --output /dev/null
+          google-chrome --headless --disable-dev-shm-usage --virtual-time-budget=5000 --dump-dom "$url" > "$RUNNER_TEMP/todo-browser.html"
+          sed -n '/<pre id="result"/,/<\/pre>/p' "$RUNNER_TEMP/todo-browser.html"
+          grep -q '<pre id="result" data-status="pass">' "$RUNNER_TEMP/todo-browser.html"
+      - name: Проверить чистоту рабочей копии
+        working-directory: project-clean-check
+        run: |
+          git status --short --branch
+          test -z "$(git status --porcelain)"
