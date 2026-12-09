@@ -24,6 +24,10 @@
     }
 
     async function check() {
+      if (location.origin !== 'http://127.0.0.1:8000') {
+        throw new Error('Запускайте эту проверку на отдельном локальном сервере.');
+      }
+
       const firstTask = 'Проверить практикум 7';
       const secondTask = 'Сдать отчёт';
       await navigate('../index.html');
