@@ -109,8 +109,16 @@ function createTaskElement(task) {
   const checkbox = document.createElement('input');
   checkbox.type = 'checkbox';
   checkbox.checked = task.done;
-  checkbox.setAttribute('aria-label', 'Отметить выполненной');
-  checkbox.addEventListener('change', () => toggleTask(task.id));
+  checkbox.setAttribute('aria-label', `${task.done ? 'Вернуть в активные' : 'Отметить выполненной'}: ${task.text}`);
+  checkbox.addEventListener('change', () => {
+    const index = Array.from(list.children).indexOf(li);
+    toggleTask(task.id);
+    // После перерисовки флажок может исчезнуть из текущего фильтра.
+    const row = list.children[index] ?? list.lastElementChild;
+    const nextFocus = row?.querySelector('input[type="checkbox"]') ??
+      document.querySelector('[data-filter][aria-pressed="true"]');
+    nextFocus?.focus();
+  });
 
   const text = document.createElement('span');
   text.className = 'task__text';
@@ -128,6 +136,7 @@ function createTaskElement(task) {
   del.className = 'task__delete';
   del.type = 'button';
   del.title = 'Удалить';
+  del.setAttribute('aria-label', `Удалить: ${task.text}`);
   del.textContent = '×';
   del.addEventListener('click', () => deleteTask(task.id));
 
