@@ -1,0 +1,22 @@
+name: CI
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    name: Синтаксис и автотесты
+    runs-on: ubuntu-latest
+    steps:
+      - name: Получить исходники
+        uses: actions/checkout@v5
+      - name: Подготовить Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+      - name: Установить по lockfile
+        run: npm ci
+      - name: Проверить проект
+        run: npm run check

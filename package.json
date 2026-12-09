@@ -4,6 +4,10 @@
   "private": true,
   "description": "Мини-задачник: HTML, CSS, JavaScript, localStorage",
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "check": "node --check storage.js && node --check tasks.js && node --check app.js && npm test"
+  },
+  "engines": {
+    "node": "24.x"
   }
 }
