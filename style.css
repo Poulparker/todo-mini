@@ -55,6 +55,7 @@ body {
 .task-form { display: flex; gap: 8px; }
 .task-form__input {
   flex: 1;
+  min-width: 0;
   padding: 10px 12px;
   border: 1px solid var(--border);
   border-radius: 8px;
