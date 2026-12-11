@@ -1,0 +1,336 @@
+[
+  {
+    "site": "Север",
+    "build": "2.0",
+    "mode": "normal",
+    "adapter": false,
+    "plugin": false,
+    "copy": true,
+    "retry": false,
+    "started": false,
+    "imported": 0,
+    "expected": 120,
+    "duplicates": 0,
+    "search": null,
+    "journal": [
+      "E_INIT: модуль не инициализировался"
+    ],
+    "id": 1
+  },
+  {
+    "site": "Север",
+    "build": "2.0",
+    "mode": "clean",
+    "adapter": false,
+    "plugin": false,
+    "copy": true,
+    "retry": false,
+    "started": true,
+    "imported": 0,
+    "expected": 120,
+    "duplicates": 0,
+    "search": null,
+    "journal": [
+      "START OK",
+      "E_SCHEMA: неизвестные поля архива"
+    ],
+    "id": 2
+  },
+  {
+    "site": "Север",
+    "build": "2.0",
+    "mode": "clean",
+    "adapter": true,
+    "plugin": false,
+    "copy": true,
+    "retry": false,
+    "started": true,
+    "imported": 120,
+    "expected": 120,
+    "duplicates": 0,
+    "search": "OK",
+    "journal": [
+      "START OK",
+      "IMPORT: завершён",
+      "SEARCH: контрольная карточка найдена"
+    ],
+    "id": 3
+  },
+  {
+    "site": "Север",
+    "build": "2.0",
+    "mode": "normal",
+    "adapter": true,
+    "plugin": false,
+    "copy": true,
+    "retry": false,
+    "started": false,
+    "imported": 0,
+    "expected": 120,
+    "duplicates": 0,
+    "search": null,
+    "journal": [
+      "E_INIT: модуль не инициализировался"
+    ],
+    "id": 4
+  },
+  {
+    "site": "Север",
+    "build": "2.0",
+    "mode": "normal",
+    "adapter": true,
+    "plugin": true,
+    "copy": true,
+    "retry": false,
+    "started": true,
+    "imported": 120,
+    "expected": 120,
+    "duplicates": 0,
+    "search": "OK",
+    "journal": [
+      "START OK",
+      "IMPORT: завершён",
+      "SEARCH: контрольная карточка найдена"
+    ],
+    "id": 5
+  },
+  {
+    "site": "Восток",
+    "build": "2.0",
+    "mode": "normal",
+    "adapter": false,
+    "plugin": false,
+    "copy": true,
+    "retry": false,
+    "started": false,
+    "imported": 0,
+    "expected": 96,
+    "duplicates": 0,
+    "search": null,
+    "journal": [
+      "E_ARCH: сборка требует 64-bit"
+    ],
+    "id": 6
+  },
+  {
+    "site": "Центр",
+    "build": "2.0",
+    "mode": "normal",
+    "adapter": false,
+    "plugin": false,
+    "copy": true,
+    "retry": false,
+    "started": true,
+    "imported": 84,
+    "expected": 84,
+    "duplicates": 0,
+    "search": "OK",
+    "journal": [
+      "START OK",
+      "IMPORT: завершён",
+      "SEARCH: контрольная карточка найдена"
+    ],
+    "id": 7
+  },
+  {
+    "site": "Запад",
+    "build": "2.0",
+    "mode": "normal",
+    "adapter": false,
+    "plugin": false,
+    "copy": true,
+    "retry": false,
+    "started": true,
+    "imported": 0,
+    "expected": 63,
+    "duplicates": 0,
+    "search": null,
+    "journal": [
+      "START OK",
+      "E_SCHEMA: неизвестные поля архива"
+    ],
+    "id": 8
+  },
+  {
+    "site": "Запад",
+    "build": "2.0",
+    "mode": "normal",
+    "adapter": true,
+    "plugin": false,
+    "copy": true,
+    "retry": false,
+    "started": true,
+    "imported": 63,
+    "expected": 63,
+    "duplicates": 0,
+    "search": "OK",
+    "journal": [
+      "START OK",
+      "IMPORT: завершён",
+      "SEARCH: контрольная карточка найдена"
+    ],
+    "id": 9
+  },
+  {
+    "site": "Центр",
+    "build": "2.0",
+    "mode": "normal",
+    "adapter": false,
+    "plugin": false,
+    "copy": true,
+    "retry": true,
+    "started": true,
+    "imported": 85,
+    "expected": 84,
+    "duplicates": 1,
+    "search": "ПОВТОР КАРТОЧКИ",
+    "journal": [
+      "START OK",
+      "IMPORT: завершён",
+      "SEARCH: контрольная карточка найдена",
+      "NETWORK: ответ оборван после первой записи",
+      "REPLAY: запись создана повторно"
+    ],
+    "id": 10
+  },
+  {
+    "site": "Центр",
+    "build": "2.1",
+    "mode": "normal",
+    "adapter": false,
+    "plugin": false,
+    "copy": true,
+    "retry": true,
+    "started": true,
+    "imported": 84,
+    "expected": 84,
+    "duplicates": 0,
+    "search": "OK",
+    "journal": [
+      "START OK",
+      "IMPORT: завершён",
+      "SEARCH: контрольная карточка найдена",
+      "NETWORK: ответ оборван после первой записи",
+      "REPLAY: повтор распознан, новых записей нет"
+    ],
+    "id": 11
+  },
+  {
+    "site": "Центр",
+    "build": "2.1",
+    "mode": "normal",
+    "adapter": false,
+    "plugin": false,
+    "copy": true,
+    "retry": false,
+    "started": true,
+    "imported": 84,
+    "expected": 84,
+    "duplicates": 0,
+    "search": "OK",
+    "journal": [
+      "START OK",
+      "IMPORT: завершён",
+      "SEARCH: контрольная карточка найдена"
+    ],
+    "id": 12
+  },
+  {
+    "site": "Север",
+    "build": "2.1",
+    "mode": "normal",
+    "adapter": true,
+    "plugin": true,
+    "copy": true,
+    "retry": true,
+    "started": true,
+    "imported": 120,
+    "expected": 120,
+    "duplicates": 0,
+    "search": "OK",
+    "journal": [
+      "START OK",
+      "IMPORT: завершён",
+      "SEARCH: контрольная карточка найдена",
+      "NETWORK: ответ оборван после первой записи",
+      "REPLAY: повтор распознан, новых записей нет"
+    ],
+    "id": 13
+  },
+  {
+    "site": "Центр",
+    "build": "2.1",
+    "mode": "normal",
+    "adapter": false,
+    "plugin": false,
+    "copy": true,
+    "retry": true,
+    "started": true,
+    "imported": 84,
+    "expected": 84,
+    "duplicates": 0,
+    "search": "OK",
+    "journal": [
+      "START OK",
+      "IMPORT: завершён",
+      "SEARCH: контрольная карточка найдена",
+      "NETWORK: ответ оборван после первой записи",
+      "REPLAY: повтор распознан, новых записей нет"
+    ],
+    "id": 14
+  },
+  {
+    "site": "Юг",
+    "build": "2.1",
+    "mode": "normal",
+    "adapter": false,
+    "plugin": false,
+    "copy": true,
+    "retry": true,
+    "started": false,
+    "imported": 0,
+    "expected": 72,
+    "duplicates": 0,
+    "search": null,
+    "journal": [
+      "E_INIT: модуль не инициализировался"
+    ],
+    "id": 15
+  },
+  {
+    "site": "Восток",
+    "build": "2.1",
+    "mode": "normal",
+    "adapter": false,
+    "plugin": false,
+    "copy": true,
+    "retry": true,
+    "started": false,
+    "imported": 0,
+    "expected": 96,
+    "duplicates": 0,
+    "search": null,
+    "journal": [
+      "E_ARCH: сборка требует 64-bit"
+    ],
+    "id": 16
+  },
+  {
+    "site": "Восток",
+    "build": "2.1",
+    "mode": "normal",
+    "adapter": false,
+    "plugin": false,
+    "copy": true,
+    "retry": true,
+    "started": false,
+    "imported": 0,
+    "expected": 96,
+    "duplicates": 0,
+    "search": null,
+    "journal": [
+      "E_ARCH: сборка требует 64-bit"
+    ],
+    "id": 17
+  }
+]
