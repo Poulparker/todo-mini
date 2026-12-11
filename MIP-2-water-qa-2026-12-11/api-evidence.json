@@ -1,0 +1,2137 @@
+{
+  "origin": "http://127.0.0.1:8765",
+  "method": "real HTTP via Python urllib; UI observations are in a separate evidence file",
+  "source_sha256": {
+    "run.py": "280cbb2c1184979f71bcec1c08e9c61b6438f24316be26630c604f4ad95219ae",
+    "index.html": "5fe05b5cb9c6040852979efbfd690c01b8519adf70da308811f2f33818521300"
+  },
+  "events": [
+    {
+      "id": 1,
+      "case": "base-boundary-0-reset",
+      "at_utc": "2026-12-11T16:21:32.511124+00:00",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/api/reset",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "156",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 0, \"status\": \"черновик\", \"version\": 1}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 0,
+          "status": "черновик",
+          "version": 1
+        }
+      }
+    },
+    {
+      "id": 2,
+      "case": "base-boundary-0",
+      "at_utc": "2026-12-11T16:21:32.535408+00:00",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "samples": 0,
+          "version": 1,
+          "variant": "base"
+        }
+      },
+      "response": {
+        "status": 422,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "58",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"error\": \"Число проб вне диапазона\"}",
+        "body": {
+          "error": "Число проб вне диапазона"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "case": "base-boundary-0-get",
+      "at_utc": "2026-12-11T16:21:32.535408+00:00",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {},
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "156",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 0, \"status\": \"черновик\", \"version\": 1}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 0,
+          "status": "черновик",
+          "version": 1
+        }
+      }
+    },
+    {
+      "id": 4,
+      "case": "base-boundary-1-reset",
+      "at_utc": "2026-12-11T16:21:32.541085+00:00",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/api/reset",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "156",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 0, \"status\": \"черновик\", \"version\": 1}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 0,
+          "status": "черновик",
+          "version": 1
+        }
+      }
+    },
+    {
+      "id": 5,
+      "case": "base-boundary-1",
+      "at_utc": "2026-12-11T16:21:32.559533+00:00",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "samples": 1,
+          "version": 1,
+          "variant": "base"
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "154",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 1, \"status\": \"принято\", \"version\": 2}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 1,
+          "status": "принято",
+          "version": 2
+        }
+      }
+    },
+    {
+      "id": 6,
+      "case": "base-boundary-1-get",
+      "at_utc": "2026-12-11T16:21:32.561045+00:00",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {},
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "154",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 1, \"status\": \"принято\", \"version\": 2}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 1,
+          "status": "принято",
+          "version": 2
+        }
+      }
+    },
+    {
+      "id": 7,
+      "case": "base-boundary-3-reset",
+      "at_utc": "2026-12-11T16:21:32.575779+00:00",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/api/reset",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "156",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 0, \"status\": \"черновик\", \"version\": 1}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 0,
+          "status": "черновик",
+          "version": 1
+        }
+      }
+    },
+    {
+      "id": 8,
+      "case": "base-boundary-3",
+      "at_utc": "2026-12-11T16:21:32.575779+00:00",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "samples": 3,
+          "version": 1,
+          "variant": "base"
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "154",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 3, \"status\": \"принято\", \"version\": 2}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 3,
+          "status": "принято",
+          "version": 2
+        }
+      }
+    },
+    {
+      "id": 9,
+      "case": "base-boundary-3-get",
+      "at_utc": "2026-12-11T16:21:32.575779+00:00",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {},
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "154",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 3, \"status\": \"принято\", \"version\": 2}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 3,
+          "status": "принято",
+          "version": 2
+        }
+      }
+    },
+    {
+      "id": 10,
+      "case": "base-boundary-4-reset",
+      "at_utc": "2026-12-11T16:21:32.581107+00:00",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/api/reset",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "156",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 0, \"status\": \"черновик\", \"version\": 1}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 0,
+          "status": "черновик",
+          "version": 1
+        }
+      }
+    },
+    {
+      "id": 11,
+      "case": "base-boundary-4",
+      "at_utc": "2026-12-11T16:21:32.591279+00:00",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "samples": 4,
+          "version": 1,
+          "variant": "base"
+        }
+      },
+      "response": {
+        "status": 422,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "58",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"error\": \"Число проб вне диапазона\"}",
+        "body": {
+          "error": "Число проб вне диапазона"
+        }
+      }
+    },
+    {
+      "id": 12,
+      "case": "base-boundary-4-get",
+      "at_utc": "2026-12-11T16:21:32.592908+00:00",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {},
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "156",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 0, \"status\": \"черновик\", \"version\": 1}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 0,
+          "status": "черновик",
+          "version": 1
+        }
+      }
+    },
+    {
+      "id": 13,
+      "case": "candidate-boundary-0-reset",
+      "at_utc": "2026-12-11T16:21:32.592908+00:00",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/api/reset",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "156",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 0, \"status\": \"черновик\", \"version\": 1}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 0,
+          "status": "черновик",
+          "version": 1
+        }
+      }
+    },
+    {
+      "id": 14,
+      "case": "candidate-boundary-0",
+      "at_utc": "2026-12-11T16:21:32.592908+00:00",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "samples": 0,
+          "version": 1,
+          "variant": "candidate"
+        }
+      },
+      "response": {
+        "status": 422,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "58",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"error\": \"Число проб вне диапазона\"}",
+        "body": {
+          "error": "Число проб вне диапазона"
+        }
+      }
+    },
+    {
+      "id": 15,
+      "case": "candidate-boundary-0-get",
+      "at_utc": "2026-12-11T16:21:32.601097+00:00",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {},
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "156",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 0, \"status\": \"черновик\", \"version\": 1}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 0,
+          "status": "черновик",
+          "version": 1
+        }
+      }
+    },
+    {
+      "id": 16,
+      "case": "candidate-boundary-1-reset",
+      "at_utc": "2026-12-11T16:21:32.617537+00:00",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/api/reset",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "156",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 0, \"status\": \"черновик\", \"version\": 1}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 0,
+          "status": "черновик",
+          "version": 1
+        }
+      }
+    },
+    {
+      "id": 17,
+      "case": "candidate-boundary-1",
+      "at_utc": "2026-12-11T16:21:32.628463+00:00",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "samples": 1,
+          "version": 1,
+          "variant": "candidate"
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "154",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 1, \"status\": \"принято\", \"version\": 2}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 1,
+          "status": "принято",
+          "version": 2
+        }
+      }
+    },
+    {
+      "id": 18,
+      "case": "candidate-boundary-1-get",
+      "at_utc": "2026-12-11T16:21:32.631571+00:00",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {},
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "154",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 1, \"status\": \"принято\", \"version\": 2}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 1,
+          "status": "принято",
+          "version": 2
+        }
+      }
+    },
+    {
+      "id": 19,
+      "case": "candidate-boundary-3-reset",
+      "at_utc": "2026-12-11T16:21:32.652731+00:00",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/api/reset",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "156",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 0, \"status\": \"черновик\", \"version\": 1}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 0,
+          "status": "черновик",
+          "version": 1
+        }
+      }
+    },
+    {
+      "id": 20,
+      "case": "candidate-boundary-3",
+      "at_utc": "2026-12-11T16:21:32.652731+00:00",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "samples": 3,
+          "version": 1,
+          "variant": "candidate"
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "154",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 3, \"status\": \"принято\", \"version\": 2}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 3,
+          "status": "принято",
+          "version": 2
+        }
+      }
+    },
+    {
+      "id": 21,
+      "case": "candidate-boundary-3-get",
+      "at_utc": "2026-12-11T16:21:32.652731+00:00",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {},
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "154",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 3, \"status\": \"принято\", \"version\": 2}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 3,
+          "status": "принято",
+          "version": 2
+        }
+      }
+    },
+    {
+      "id": 22,
+      "case": "candidate-boundary-4-reset",
+      "at_utc": "2026-12-11T16:21:32.652731+00:00",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/api/reset",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "156",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 0, \"status\": \"черновик\", \"version\": 1}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 0,
+          "status": "черновик",
+          "version": 1
+        }
+      }
+    },
+    {
+      "id": 23,
+      "case": "candidate-boundary-4",
+      "at_utc": "2026-12-11T16:21:32.661434+00:00",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "samples": 4,
+          "version": 1,
+          "variant": "candidate"
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "154",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 4, \"status\": \"принято\", \"version\": 2}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 4,
+          "status": "принято",
+          "version": 2
+        }
+      }
+    },
+    {
+      "id": 24,
+      "case": "candidate-boundary-4-get",
+      "at_utc": "2026-12-11T16:21:32.661434+00:00",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {},
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "154",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 4, \"status\": \"принято\", \"version\": 2}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 4,
+          "status": "принято",
+          "version": 2
+        }
+      }
+    },
+    {
+      "id": 25,
+      "case": "control-ui-4-reset",
+      "at_utc": "2026-12-11T16:21:32.661434+00:00",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/api/reset",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "156",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 0, \"status\": \"черновик\", \"version\": 1}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 0,
+          "status": "черновик",
+          "version": 1
+        }
+      }
+    },
+    {
+      "id": 26,
+      "case": "control-ui-4",
+      "at_utc": "2026-12-11T16:21:32.661434+00:00",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "samples": 4,
+          "version": 1,
+          "variant": "ui"
+        }
+      },
+      "response": {
+        "status": 422,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "58",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"error\": \"Число проб вне диапазона\"}",
+        "body": {
+          "error": "Число проб вне диапазона"
+        }
+      }
+    },
+    {
+      "id": 27,
+      "case": "control-ui-4-get",
+      "at_utc": "2026-12-11T16:21:32.669555+00:00",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {},
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "156",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 0, \"status\": \"черновик\", \"version\": 1}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 0,
+          "status": "черновик",
+          "version": 1
+        }
+      }
+    },
+    {
+      "id": 28,
+      "case": "control-api-4-reset",
+      "at_utc": "2026-12-11T16:21:32.671066+00:00",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/api/reset",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "156",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 0, \"status\": \"черновик\", \"version\": 1}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 0,
+          "status": "черновик",
+          "version": 1
+        }
+      }
+    },
+    {
+      "id": 29,
+      "case": "control-api-4",
+      "at_utc": "2026-12-11T16:21:32.671066+00:00",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "samples": 4,
+          "version": 1,
+          "variant": "api"
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "154",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 4, \"status\": \"принято\", \"version\": 2}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 4,
+          "status": "принято",
+          "version": 2
+        }
+      }
+    },
+    {
+      "id": 30,
+      "case": "control-api-4-get",
+      "at_utc": "2026-12-11T16:21:32.671066+00:00",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {},
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "154",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 4, \"status\": \"принято\", \"version\": 2}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 4,
+          "status": "принято",
+          "version": 2
+        }
+      }
+    },
+    {
+      "id": 31,
+      "case": "control-transport-1-reset",
+      "at_utc": "2026-12-11T16:21:32.678074+00:00",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/api/reset",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "156",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 0, \"status\": \"черновик\", \"version\": 1}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 0,
+          "status": "черновик",
+          "version": 1
+        }
+      }
+    },
+    {
+      "id": 32,
+      "case": "control-transport-1",
+      "at_utc": "2026-12-11T16:21:32.702774+00:00",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "samples": 1,
+          "version": 1,
+          "variant": "transport"
+        }
+      },
+      "response": {
+        "status": 503,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "63",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"error\": \"Сервис временно недоступен\"}",
+        "body": {
+          "error": "Сервис временно недоступен"
+        }
+      }
+    },
+    {
+      "id": 33,
+      "case": "control-transport-1-get",
+      "at_utc": "2026-12-11T16:21:32.718660+00:00",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {},
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "156",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 0, \"status\": \"черновик\", \"version\": 1}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 0,
+          "status": "черновик",
+          "version": 1
+        }
+      }
+    },
+    {
+      "id": 34,
+      "case": "base-two-clients-api-reset",
+      "at_utc": "2026-12-11T16:21:32.743593+00:00",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/api/reset",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "156",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 0, \"status\": \"черновик\", \"version\": 1}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 0,
+          "status": "черновик",
+          "version": 1
+        }
+      }
+    },
+    {
+      "id": 35,
+      "case": "base-two-clients-api-A-read",
+      "at_utc": "2026-12-11T16:21:32.759801+00:00",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {},
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "156",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 0, \"status\": \"черновик\", \"version\": 1}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 0,
+          "status": "черновик",
+          "version": 1
+        }
+      }
+    },
+    {
+      "id": 36,
+      "case": "base-two-clients-api-B-read",
+      "at_utc": "2026-12-11T16:21:32.761310+00:00",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {},
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "156",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 0, \"status\": \"черновик\", \"version\": 1}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 0,
+          "status": "черновик",
+          "version": 1
+        }
+      }
+    },
+    {
+      "id": 37,
+      "case": "base-two-clients-api-A-send-2",
+      "at_utc": "2026-12-11T16:21:32.776135+00:00",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "samples": 2,
+          "version": 1,
+          "variant": "base"
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "154",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 2, \"status\": \"принято\", \"version\": 2}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 2,
+          "status": "принято",
+          "version": 2
+        }
+      }
+    },
+    {
+      "id": 38,
+      "case": "base-two-clients-api-B-stale-send-1",
+      "at_utc": "2026-12-11T16:21:32.776135+00:00",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "samples": 1,
+          "version": 1,
+          "variant": "base"
+        }
+      },
+      "response": {
+        "status": 409,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "63",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"error\": \"Версия устарела\", \"currentVersion\": 2}",
+        "body": {
+          "error": "Версия устарела",
+          "currentVersion": 2
+        }
+      }
+    },
+    {
+      "id": 39,
+      "case": "base-two-clients-api-B-reread",
+      "at_utc": "2026-12-11T16:21:32.781077+00:00",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {},
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "154",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 2, \"status\": \"принято\", \"version\": 2}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 2,
+          "status": "принято",
+          "version": 2
+        }
+      }
+    },
+    {
+      "id": 40,
+      "case": "base-two-clients-api-B-explicit-retry",
+      "at_utc": "2026-12-11T16:21:32.784431+00:00",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "samples": 1,
+          "version": 2,
+          "variant": "base"
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "154",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 1, \"status\": \"принято\", \"version\": 3}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 1,
+          "status": "принято",
+          "version": 3
+        }
+      }
+    },
+    {
+      "id": 41,
+      "case": "base-two-clients-api-final-get",
+      "at_utc": "2026-12-11T16:21:32.809302+00:00",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {},
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "154",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 1, \"status\": \"принято\", \"version\": 3}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 1,
+          "status": "принято",
+          "version": 3
+        }
+      }
+    },
+    {
+      "id": 42,
+      "case": "candidate-two-clients-api-reset",
+      "at_utc": "2026-12-11T16:21:32.835393+00:00",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/api/reset",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "156",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 0, \"status\": \"черновик\", \"version\": 1}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 0,
+          "status": "черновик",
+          "version": 1
+        }
+      }
+    },
+    {
+      "id": 43,
+      "case": "candidate-two-clients-api-A-read",
+      "at_utc": "2026-12-11T16:21:32.835393+00:00",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {},
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "156",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 0, \"status\": \"черновик\", \"version\": 1}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 0,
+          "status": "черновик",
+          "version": 1
+        }
+      }
+    },
+    {
+      "id": 44,
+      "case": "candidate-two-clients-api-B-read",
+      "at_utc": "2026-12-11T16:21:32.835393+00:00",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {},
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "156",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 0, \"status\": \"черновик\", \"version\": 1}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 0,
+          "status": "черновик",
+          "version": 1
+        }
+      }
+    },
+    {
+      "id": 45,
+      "case": "candidate-two-clients-api-A-send-2",
+      "at_utc": "2026-12-11T16:21:32.853253+00:00",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "samples": 2,
+          "version": 1,
+          "variant": "candidate"
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "154",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 2, \"status\": \"принято\", \"version\": 2}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 2,
+          "status": "принято",
+          "version": 2
+        }
+      }
+    },
+    {
+      "id": 46,
+      "case": "candidate-two-clients-api-B-stale-send-1",
+      "at_utc": "2026-12-11T16:21:32.875578+00:00",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "samples": 1,
+          "version": 1,
+          "variant": "candidate"
+        }
+      },
+      "response": {
+        "status": 409,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "63",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"error\": \"Версия устарела\", \"currentVersion\": 2}",
+        "body": {
+          "error": "Версия устарела",
+          "currentVersion": 2
+        }
+      }
+    },
+    {
+      "id": 47,
+      "case": "candidate-two-clients-api-B-reread",
+      "at_utc": "2026-12-11T16:21:32.892288+00:00",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {},
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "154",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 2, \"status\": \"принято\", \"version\": 2}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 2,
+          "status": "принято",
+          "version": 2
+        }
+      }
+    },
+    {
+      "id": 48,
+      "case": "candidate-two-clients-api-B-explicit-retry",
+      "at_utc": "2026-12-11T16:21:32.908655+00:00",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "samples": 1,
+          "version": 2,
+          "variant": "candidate"
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "154",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 1, \"status\": \"принято\", \"version\": 3}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 1,
+          "status": "принято",
+          "version": 3
+        }
+      }
+    },
+    {
+      "id": 49,
+      "case": "candidate-two-clients-api-final-get",
+      "at_utc": "2026-12-11T16:21:32.911033+00:00",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {},
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "154",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 1, \"status\": \"принято\", \"version\": 3}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 1,
+          "status": "принято",
+          "version": 3
+        }
+      }
+    },
+    {
+      "id": 50,
+      "case": "ui-two-clients-api-reset",
+      "at_utc": "2026-12-11T16:21:32.932928+00:00",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/api/reset",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "156",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 0, \"status\": \"черновик\", \"version\": 1}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 0,
+          "status": "черновик",
+          "version": 1
+        }
+      }
+    },
+    {
+      "id": 51,
+      "case": "ui-two-clients-api-A-read",
+      "at_utc": "2026-12-11T16:21:32.932928+00:00",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {},
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "156",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 0, \"status\": \"черновик\", \"version\": 1}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 0,
+          "status": "черновик",
+          "version": 1
+        }
+      }
+    },
+    {
+      "id": 52,
+      "case": "ui-two-clients-api-B-read",
+      "at_utc": "2026-12-11T16:21:32.957244+00:00",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {},
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "156",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 0, \"status\": \"черновик\", \"version\": 1}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 0,
+          "status": "черновик",
+          "version": 1
+        }
+      }
+    },
+    {
+      "id": 53,
+      "case": "ui-two-clients-api-A-send-2",
+      "at_utc": "2026-12-11T16:21:32.957244+00:00",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "samples": 2,
+          "version": 1,
+          "variant": "ui"
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "154",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 2, \"status\": \"принято\", \"version\": 2}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 2,
+          "status": "принято",
+          "version": 2
+        }
+      }
+    },
+    {
+      "id": 54,
+      "case": "ui-two-clients-api-B-stale-send-1",
+      "at_utc": "2026-12-11T16:21:32.973529+00:00",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "samples": 1,
+          "version": 1,
+          "variant": "ui"
+        }
+      },
+      "response": {
+        "status": 409,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "63",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"error\": \"Версия устарела\", \"currentVersion\": 2}",
+        "body": {
+          "error": "Версия устарела",
+          "currentVersion": 2
+        }
+      }
+    },
+    {
+      "id": 55,
+      "case": "ui-two-clients-api-B-reread",
+      "at_utc": "2026-12-11T16:21:32.991228+00:00",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {},
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:32 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "154",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 2, \"status\": \"принято\", \"version\": 2}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 2,
+          "status": "принято",
+          "version": 2
+        }
+      }
+    },
+    {
+      "id": 56,
+      "case": "ui-two-clients-api-B-explicit-retry",
+      "at_utc": "2026-12-11T16:21:33.006407+00:00",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "samples": 1,
+          "version": 2,
+          "variant": "ui"
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:33 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "154",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 1, \"status\": \"принято\", \"version\": 3}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 1,
+          "status": "принято",
+          "version": 3
+        }
+      }
+    },
+    {
+      "id": 57,
+      "case": "ui-two-clients-api-final-get",
+      "at_utc": "2026-12-11T16:21:33.010435+00:00",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:8765/api/batch",
+        "headers": {},
+        "body": null
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Server": "BaseHTTP/0.6 Python/3.12.16",
+          "Date": "Fri, 11 Dec 2026 16:21:33 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "154",
+          "Cache-Control": "no-store"
+        },
+        "body_text": "{\"id\": \"W-31\", \"room\": \"Северный водозабор\", \"date\": \"2026-12-19\", \"capacity\": 3, \"samples\": 1, \"status\": \"принято\", \"version\": 3}",
+        "body": {
+          "id": "W-31",
+          "room": "Северный водозабор",
+          "date": "2026-12-19",
+          "capacity": 3,
+          "samples": 1,
+          "status": "принято",
+          "version": 3
+        }
+      }
+    }
+  ],
+  "cases": [
+    {
+      "case": "base-boundary-0",
+      "post_event": 2,
+      "get_event": 3,
+      "expected_status": 422,
+      "actual_status": 422,
+      "expected_state": {
+        "samples": 0,
+        "version": 1
+      },
+      "actual_state": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 0,
+        "status": "черновик",
+        "version": 1
+      },
+      "passed": true
+    },
+    {
+      "case": "base-boundary-1",
+      "post_event": 5,
+      "get_event": 6,
+      "expected_status": 200,
+      "actual_status": 200,
+      "expected_state": {
+        "samples": 1,
+        "version": 2
+      },
+      "actual_state": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 1,
+        "status": "принято",
+        "version": 2
+      },
+      "passed": true
+    },
+    {
+      "case": "base-boundary-3",
+      "post_event": 8,
+      "get_event": 9,
+      "expected_status": 200,
+      "actual_status": 200,
+      "expected_state": {
+        "samples": 3,
+        "version": 2
+      },
+      "actual_state": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 3,
+        "status": "принято",
+        "version": 2
+      },
+      "passed": true
+    },
+    {
+      "case": "base-boundary-4",
+      "post_event": 11,
+      "get_event": 12,
+      "expected_status": 422,
+      "actual_status": 422,
+      "expected_state": {
+        "samples": 0,
+        "version": 1
+      },
+      "actual_state": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 0,
+        "status": "черновик",
+        "version": 1
+      },
+      "passed": true
+    },
+    {
+      "case": "candidate-boundary-0",
+      "post_event": 14,
+      "get_event": 15,
+      "expected_status": 422,
+      "actual_status": 422,
+      "expected_state": {
+        "samples": 0,
+        "version": 1
+      },
+      "actual_state": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 0,
+        "status": "черновик",
+        "version": 1
+      },
+      "passed": true
+    },
+    {
+      "case": "candidate-boundary-1",
+      "post_event": 17,
+      "get_event": 18,
+      "expected_status": 200,
+      "actual_status": 200,
+      "expected_state": {
+        "samples": 1,
+        "version": 2
+      },
+      "actual_state": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 1,
+        "status": "принято",
+        "version": 2
+      },
+      "passed": true
+    },
+    {
+      "case": "candidate-boundary-3",
+      "post_event": 20,
+      "get_event": 21,
+      "expected_status": 200,
+      "actual_status": 200,
+      "expected_state": {
+        "samples": 3,
+        "version": 2
+      },
+      "actual_state": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 3,
+        "status": "принято",
+        "version": 2
+      },
+      "passed": true
+    },
+    {
+      "case": "candidate-boundary-4",
+      "post_event": 23,
+      "get_event": 24,
+      "expected_status": 422,
+      "actual_status": 200,
+      "expected_state": {
+        "samples": 0,
+        "version": 1
+      },
+      "actual_state": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 4,
+        "status": "принято",
+        "version": 2
+      },
+      "passed": false
+    },
+    {
+      "case": "control-ui-4",
+      "post_event": 26,
+      "get_event": 27,
+      "actual_status": 422,
+      "actual_state": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 0,
+        "status": "черновик",
+        "version": 1
+      }
+    },
+    {
+      "case": "control-api-4",
+      "post_event": 29,
+      "get_event": 30,
+      "actual_status": 200,
+      "actual_state": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 4,
+        "status": "принято",
+        "version": 2
+      }
+    },
+    {
+      "case": "control-transport-1",
+      "post_event": 32,
+      "get_event": 33,
+      "actual_status": 503,
+      "actual_state": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 0,
+        "status": "черновик",
+        "version": 1
+      }
+    },
+    {
+      "case": "base-two-clients-api",
+      "conflict_event": 38,
+      "retry_event": 40,
+      "final_state": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 1,
+        "status": "принято",
+        "version": 3
+      }
+    },
+    {
+      "case": "candidate-two-clients-api",
+      "conflict_event": 46,
+      "retry_event": 48,
+      "final_state": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 1,
+        "status": "принято",
+        "version": 3
+      }
+    },
+    {
+      "case": "ui-two-clients-api",
+      "conflict_event": 54,
+      "retry_event": 56,
+      "final_state": {
+        "id": "W-31",
+        "room": "Северный водозабор",
+        "date": "2026-12-19",
+        "capacity": 3,
+        "samples": 1,
+        "status": "принято",
+        "version": 3
+      }
+    }
+  ]
+}
